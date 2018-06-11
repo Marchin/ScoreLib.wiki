@@ -1,1 +1,1 @@
-Welcome to the ScoreLib wiki!
+ScoreLib is a library that provides an interface for a score system.
