@@ -1,0 +1,1 @@
+ScoreLib works with names up to 15 characters long.
